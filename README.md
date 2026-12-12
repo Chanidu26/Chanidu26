@@ -49,15 +49,7 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
   
 <h1 align="center">Github Stats:</h1>
 
-<div align="center">
-  <img src="https://github-all-stats.vercel.app/api?username=Chanidu26&v=1" alt="My GitHub Stats" />
-</div>
-
-<hr>
-
-<h1 align="center">Contributions:</h1>
-
-  [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Chanidu26&bg_color=000000&color=ffffff&line=4c8d30&point=2b9185&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+  [![GitHub Streak](https://streak-stats.demolab.com/?user=Chanidu26&theme=dark)](https://git.io/streak-stats)
 
 <hr>
 
@@ -80,7 +72,7 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
 <h3 align="center">DevOps:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,github,gitlab,linux,ansible,terraform,kubernetes&perline=14" />
+    <img src="https://skillicons.dev/icons?i=docker,github,gitlab,linux,ansible,terraform,kubernetes,helm,kustomize&perline=14" />
   </a>
 </p>
 
@@ -94,14 +86,14 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
 <h3 align="center">Monitoring and Observebility:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=14" />
+    <img src="https://skillicons.dev/icons?i=prometheus,grafana,datadog,loki,elasticsearch,logstash,kibana,fluentbit&perline=14" />
   </a>
 </p>
 
 <h3 align="center">Tools:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,discord,photoshop,postman,vscode&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,discord,photoshop,postman,vscode,claude,githubcopilot&perline=14" />
   </a>
 </p>
 
