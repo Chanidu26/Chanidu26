@@ -64,21 +64,23 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
 <h3 align="center">Programming Languages:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,html,java,js,nodejs,py,ts&perline=14" />
+    <img src="https://skillicons.dev/icons?i=cpp,html,java,js,py,ts&perline=14" />
   </a>
 </p>
 
-<h3 align="center">Web Development:</h3>
+<h3 align="center">Software Development:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,postgres,express,figma,firebase,github,html,mongodb,mysql,nextjs,nodejs,react,redux,tailwind&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,postgres,express,kafka,firebase,github,mongodb,mysql,spring,nextjs,nodejs,react,redux,tailwind&perline=14" />
   </a>
 </p>
 
 <h3 align="center">DevOps:</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,github,gitlab,linux,ansible,terraform,kubernetes,helm,kustomize&perline=14" />
+  <a href="https://go-skill-icons.vercel.app/">
+    <img
+      src="https://go-skill-icons.vercel.app/api/icons?i=docker,github,gitlab,linux,ansible,terraform,kubernetes,helm,ubuntu,vim,nginx"
+    />
   </a>
 </p>
 
@@ -91,15 +93,19 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
 
 <h3 align="center">Monitoring and Observebility:</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=prometheus,grafana,datadog,loki,elasticsearch,logstash,kibana,fluentbit&perline=14" />
+  <a href="https://go-skill-icons.vercel.app/">
+    <img
+      src="https://go-skill-icons.vercel.app/api/icons?i=prometheus,grafana,datadog,elasticsearch,kibana"
+    />
   </a>
 </p>
 
-<h3 align="center">Tools:</h3>
+<h3 align="center">AI and Tools:</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,discord,photoshop,postman,vscode,claude,githubcopilot&perline=14" />
+  <a href="https://go-skill-icons.vercel.app/">
+    <img
+      src="https://go-skill-icons.vercel.app/api/icons?i=claude,cursor,chatgpt,githubcopilot,vscode,discord,figma,photoshop,postman"
+    />
   </a>
 </p>
 
