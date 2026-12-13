@@ -1,19 +1,11 @@
-<p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<!-- <p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> -->
 
 <h1 align="center">Hi 👋, I'm Chanidu Karunarathna</h1>
 <h3 align="center">Bsc. (Hons) Computer Engineering Graduate @ University of Ruhuna | AWS Certified Solution Architect - Associate | DevOps | SRE | Cloud | Platform Engineering</h3>
 
 <div align="center">
  <img src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif"/>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
-  </picture>
 </div>
 
 <div align="center">
@@ -43,7 +35,7 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
 </tr>
 </table>
 
-<hr>
+<!-- <hr>
 
 <h1 align="center">Badges and Credentials:</h1> 
 
@@ -51,7 +43,7 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
   <img height="150" src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="Badge">
   <!-- <img height="150" src="https://images.credly.com/images/cd038261-9d1c-4792-bc62-3a3b5bda175c/blob" alt="Badge">
    <img height="150" src="https://logionblog.wordpress.com/wp-content/uploads/2020/12/microsoft-certified-azure-administrator-associate-az-104-11.png" alt="Badge"> -->
-</div>
+<!-- </div> --> -->
 
 <hr>
   
@@ -123,6 +115,14 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
 
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
+  </picture>
+</div>
 
 
 
