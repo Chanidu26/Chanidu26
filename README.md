@@ -5,7 +5,11 @@
 <h3 align="center">Bsc. (Hons) Computer Engineering Graduate @ University of Ruhuna | AWS Certified Solution Architect - Associate | DevOps | SRE | Cloud | Platform Engineering</h3>
 
 <div align="center">
-  <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Deri-Kurniawan/Deri-Kurniawan/output/github-snake.svg" />
+  </picture>
 </div>
 
 <div align="center">
@@ -49,7 +53,9 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
   
 <h1 align="center">Github Stats:</h1>
 
-  [![GitHub Streak](https://streak-stats.demolab.com/?user=Chanidu26&theme=dark)](https://git.io/streak-stats)
+  <div align="center">
+    <img src="https://streak-stats.demolab.com?user=Chanidu26&theme=highcontrast&hide_border=true&border_radius=15&date_format=j%20M%5B%20Y%5D&card_width=835" alt="GitHub Streak"/>
+  </div>
 
 <hr>
 
