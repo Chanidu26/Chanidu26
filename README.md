@@ -50,7 +50,8 @@ I recently completed a DevOps Internship at GTN Technologies, where I gained han
 <h1 align="center">Github Stats:</h1>
 
   <div align="center">
-    <img src="https://streak-stats.demolab.com?user=Chanidu26&theme=highcontrast&hide_border=true&border_radius=15&date_format=j%20M%5B%20Y%5D&card_width=835" alt="GitHub Streak"/>
+    <img src="https://awesome-github-stats.azurewebsites.net/user-stats/Chanidu26?theme=dark&cardType=level" height="195" alt="Awesome GitHub Stats" />
+   <img src="https://github-readme-streak-stats-steel-pi.vercel.app?user=Chanidu26&private=true&theme=gruvbox-duo&hide_border=false&date_format=j%20M%5B%20Y%5D&mode=weekly" height="195" alt="GitHub Streak" />
   </div>
 
 <hr>
